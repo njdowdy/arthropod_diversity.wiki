@@ -1,4 +1,4 @@
-Agenda Nov 11, 2019
+=== Agenda Nov 11, 2019
 
 1. Review of resources 
       - Github for project management, DropBox for files, G-Drive as needed, Current model is start docs in G-Drive and 
@@ -25,7 +25,7 @@ Agenda Nov 11, 2019
 
 
 
-Agenda Nov 5, 2019
+=== Agenda Nov 5, 2019
 Need to update collections and will download final set by first week in December
 Still contemplating options, key recent review papers are in \Biodiversity_NA_2020\EndNote_PDFs\Recent Reviews
 E.g., Data imputation, random and/or relative assignment of records?
@@ -36,7 +36,7 @@ To do list
 Provide family list and assign ecological functions to each family
 Identify methods for some basic queries (e.g., compare with global names list
 
-Agenda Oct 29, 2019
+=== Agenda Oct 29, 2019
 Four areas of the review; 1) Data quality-quantity, 2) Expected vs Observed for major taxa &amp;
 ecological groups, 3) Spatial coverage, and 4) Temporal coverage.
 1-2 figures (can be multi pane) for each of the four sections and 1-2 supplemental tables if
