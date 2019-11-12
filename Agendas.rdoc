@@ -1,7 +1,9 @@
 Agenda Nov 11, 2019
 
 1. Review of resources 
-      - Github for project management, DropBox for files, G-Drive as needed (should we put csvs and summary sheets here?)
+      - Github for project management, DropBox for files, G-Drive as needed, Current model is start docs in G-Drive and 
+        final ones get shifted to DropBox (should we put csvs and summary sheets here?)
+        
       - Museum Review in DropBox for reference (i.e. what is already covered)
       -longer term resources (running list of traits, status of taxa, extension of Arthropod Collections Index). This also 
        includes developing manuscript collaboratives.
